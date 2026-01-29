@@ -1,0 +1,17 @@
+﻿@model Product
+
+
+<form asp-controller="Product" asp-action="CreateProduct" method="post">
+
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+        <label asp-for="Price"></label>
+        <input asp-for="Price" class="form-control" />
+        <span asp-validation-for="Price" class="text-danger"></span>
+        
+    </div>
+    <button type="submit" class="btn btn-primary mt-2">Create Product</button>
+
+</form>
